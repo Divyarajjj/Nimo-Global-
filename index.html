@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO & Meta -->
+    <title>NIMO Global Pvt Ltd | Chartered Accountants & Tax Consultants in Ahmedabad</title>
+    <meta name="description" content="NIMO Global Pvt Ltd is an Ahmedabad-based accounting and consultancy firm offering bookkeeping, tax planning, GST compliance, audit, and business advisory services for startups, SMEs, and enterprises.">
+    <meta name="keywords" content="Chartered Accountant Ahmedabad, Tax Consultant Ahmedabad, GST Filing, Accounting Services, Bookkeeping, Audit Firm Ahmedabad, Business Advisory India">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#1400FF">
+    <link rel="canonical" href="https://yourdomain.com/">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="NIMO Global Pvt Ltd | Chartered Accountants & Tax Consultants in Ahmedabad">
+    <meta property="og:description" content="Professional accounting, tax, audit, and advisory services in Ahmedabad.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourdomain.com/">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body style="opacity: 0; transition: opacity 0.6s ease;">
+
+    <!-- ============================================================
+         NAVIGATION
+         ============================================================ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" onclick="navigateTo('home'); return false;">
+                <span class="logo-name">NIMO Global</span>
+                <span class="logo-dot"></span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#" class="active" data-page="home" onclick="navigateTo('home'); return false;">Home</a></li>
+                <li><a href="#" data-page="accounting" onclick="navigateTo('accounting'); return false;">Services</a></li>
+                <li><a href="#" data-page="about" onclick="navigateTo('about'); return false;">About</a></li>
+                <li><a href="#" class="nav-cta" onclick="navigateTo('about'); scrollToContact(); return false;">Contact</a></li>
+            </ul>
+
+            <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- ============================================================
+         PAGE: HOME
+         ============================================================ -->
+    <div class="page active" id="page-home">
+
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-label">Accounting & Consultancy</div>
+                <h1>Professional Accounting & Tax Advisory<br><em>for Growing Businesses</em></h1>
+                <p class="hero-desc">NIMO Global provides structured accounting, tax, audit, and advisory services designed to ensure compliance, clarity, and sustainable business growth.</p>
+                <p style="font-size:0.82rem; color:rgba(255,255,255,0.5); margin-top:-1.5rem; margin-bottom:2.5rem;">
+                    Serving startups, SMEs, and established enterprises across Ahmedabad and beyond.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn-primary" onclick="navigateTo('accounting')">
+                        Explore Our Services
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a class="btn-text" onclick="navigateTo('about')">Learn About Us</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section class="section">
+            <div class="section-inner">
+                <div class="services-header reveal">
+                    <div>
+                        <div class="section-label">Services</div>
+                        <h2 class="section-title">What We Do</h2>
+                    </div>
+                    <p class="section-desc">End-to-end financial, compliance, and advisory solutions tailored to your business.</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card card-reveal" style="transition-delay: 0s;">
+                        <div class="service-num">01</div>
+                        <h3>Accounting & Bookkeeping</h3>
+                        <p>Systematic financial record maintenance — from ledger management to reconciliation, handled with care and rigour.</p>
+                    </div>
+                    <div class="service-card card-reveal" style="transition-delay: 0.09s;">
+                        <div class="service-num">02</div>
+                        <h3>Tax Planning & Compliance</h3>
+                        <p>Strategic tax structuring, GST filings, and income tax returns — minimising liability, maximising efficiency.</p>
+                    </div>
+                    <div class="service-card card-reveal" style="transition-delay: 0.18s;">
+                        <div class="service-num">03</div>
+                        <h3>Audit & Assurance</h3>
+                        <p>Statutory, internal, and tax audits conducted with thoroughness — building stakeholder trust through accuracy.</p>
+                    </div>
+                    <div class="service-card card-reveal" style="transition-delay: 0.27s;">
+                        <div class="service-num">04</div>
+                        <h3>Business Advisory</h3>
+                        <p>Strategic counsel on business structuring, financial modelling, and growth architecture for competitive advantage.</p>
+                    </div>
+                    <div class="service-card card-reveal" style="transition-delay: 0.36s;">
+                        <div class="service-num">05</div>
+                        <h3>Company Registration</h3>
+                        <p>Seamless incorporation — Pvt Ltd, LLP registration, partnership deeds, and MCA compliance handled end-to-end.</p>
+                    </div>
+                    <div class="service-card card-reveal" style="transition-delay: 0.45s;">
+                        <div class="service-num">06</div>
+                        <h3>Payroll Management</h3>
+                        <p>Complete payroll operations — salary computation, PF/ESI compliance, TDS deductions, and employee records.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Industries We Serve -->
+        <section class="section industries-section">
+            <div class="section-inner">
+                <div class="section-label reveal">Industries We Serve</div>
+                <h2 class="section-title reveal">Trusted Across Sectors</h2>
+                <div class="section-line reveal"></div>
+                <div class="industries-grid">
+                    <div class="industry-card card-reveal" style="transition-delay: 0s;">
+                        <h4>Startups & SMEs</h4>
+                    </div>
+                    <div class="industry-card card-reveal" style="transition-delay: 0.07s;">
+                        <h4>Manufacturing & Trading</h4>
+                    </div>
+                    <div class="industry-card card-reveal" style="transition-delay: 0.14s;">
+                        <h4>Real Estate & Construction</h4>
+                    </div>
+                    <div class="industry-card card-reveal" style="transition-delay: 0.21s;">
+                        <h4>IT & Technology Firms</h4>
+                    </div>
+                    <div class="industry-card card-reveal" style="transition-delay: 0.28s;">
+                        <h4>Professional Services</h4>
+                    </div>
+                    <div class="industry-card card-reveal" style="transition-delay: 0.35s;">
+                        <h4>E-commerce & Retail</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Us -->
+        <section class="section why-section">
+            <div class="section-inner">
+                <div class="section-label">Why NIMO Global</div>
+                <h2 class="section-title">Why Businesses Choose NIMO Global</h2>
+                <div class="section-line"></div>
+                <div class="why-layout">
+                    <div class="reveal">
+                        <div class="why-quote">Financial clarity is the foundation of sustainable business growth — and every strategic decision begins with accurate numbers.</div>
+                        <div class="why-author">— NIMO Global Philosophy</div>
+                    </div>
+                    <div class="why-features reveal">
+                        <div class="why-feature">
+                            <h4>Deep Domain Expertise</h4>
+                            <p>Extensive experience across accounting standards, tax regulations, and statutory frameworks — ensuring precise compliance at every level.</p>
+                        </div>
+                        <div class="why-feature">
+                            <h4>Unwavering Punctuality</h4>
+                            <p>Timely filings, accurate reporting, and disciplined execution — because financial deadlines are critical to operational stability.</p>
+                        </div>
+                        <div class="why-feature">
+                            <h4>Client-First Philosophy</h4>
+                            <p>Advisory solutions tailored to your specific business model, ensuring recommendations that are practical, scalable, and results-driven.</p>
+                        </div>
+                        <div class="why-feature">
+                            <h4>Absolute Confidentiality</h4>
+                            <p>Strict data security practices and professional discretion — safeguarding your financial information with uncompromising integrity.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section">
+            <div class="cta-inner reveal">
+                <h2 class="section-title">Let's Strengthen Your Financial Foundation</h2>
+                <p>Book a confidential consultation with our team and gain clarity on your accounting, tax, and compliance requirements — with no obligation.</p>
+                <a class="btn-primary" onclick="navigateTo('about'); setTimeout(scrollToContact, 300);">
+                    Book a Confidential Consultation
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <p style="font-size:0.75rem; color: #000000; margin-top:1rem;">No long-term commitment. Professional guidance from day one.</p>
+            </div>
+        </section>
+
+    </div>
+
+
+    <!-- ============================================================
+         PAGE: ACCOUNTING / SERVICES
+         ============================================================ -->
+    <div class="page" id="page-accounting">
+
+        <section class="page-hero">
+            <div class="page-hero-inner">
+                <div class="hero-label">Core Services</div>
+                <h1>Accounting & Bookkeeping</h1>
+                <p>Precise financial record-keeping and compliance solutions that form the backbone of sound business management.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-inner">
+                <div class="section-label">What We Offer</div>
+                <h2 class="section-title">Complete Accounting Solutions</h2>
+                <p class="section-desc">From day-to-day bookkeeping to complex financial reporting — your numbers, handled with precision.</p>
+                <div class="section-line"></div>
+                <div class="acc-grid reveal">
+                    <div class="acc-card">
+                        <div class="acc-num">01</div>
+                        <h3>General Bookkeeping</h3>
+                        <p>Systematic recording of all financial transactions including purchases, sales, receipts, and payments. Clean, organised books at all times.</p>
+                    </div>
+                    <div class="acc-card">
+                        <div class="acc-num">02</div>
+                        <h3>Bank Reconciliation</h3>
+                        <p>Regular reconciliation of bank statements with your accounting records to identify discrepancies and ensure accuracy.</p>
+                    </div>
+                    <div class="acc-card">
+                        <div class="acc-num">03</div>
+                        <h3>Financial Statements</h3>
+                        <p>Preparation of profit & loss statements, balance sheets, and cash flow reports in compliance with applicable standards.</p>
+                    </div>
+                    <div class="acc-card">
+                        <div class="acc-num">04</div>
+                        <h3>Accounts Payable & Receivable</h3>
+                        <p>End-to-end management of vendor payments and customer invoicing. Ageing reports and timely processing for healthy cash flow.</p>
+                    </div>
+                    <div class="acc-card">
+                        <div class="acc-num">05</div>
+                        <h3>GST & Tax Accounting</h3>
+                        <p>Accurate recording and classification of transactions for GST, TDS, and income tax compliance. Every entry audit-ready.</p>
+                    </div>
+                    <div class="acc-card">
+                        <div class="acc-num">06</div>
+                        <h3>MIS Reporting</h3>
+                        <p>Custom management reports that transform raw data into actionable business intelligence for informed decision-making.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section process-section">
+            <div class="section-inner">
+                <div class="section-label">Our Process</div>
+                <h2 class="section-title">How We Work</h2>
+                <div class="section-line"></div>
+                <div class="process-grid reveal">
+                    <div class="process-step">
+                        <div class="process-num">01</div>
+                        <h4>Discovery</h4>
+                        <p>Understanding your business model, financial structure, and specific requirements.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-num">02</div>
+                        <h4>Setup</h4>
+                        <p>Configuring systems, chart of accounts, and reporting frameworks tailored to you.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-num">03</div>
+                        <h4>Execute</h4>
+                        <p>Ongoing processing, reconciliation, and compliance with rigorous quality checks.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-num">04</div>
+                        <h4>Report</h4>
+                        <p>Timely delivery of financial reports and insights for strategic decision-making.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="cta-inner reveal">
+                <h2 class="section-title">Need Reliable Accounting Support?</h2>
+                <p>Let us handle the complexity so you can focus on building your business.</p>
+                <a class="btn-primary" onclick="navigateTo('about'); setTimeout(scrollToContact, 300);">
+                    Get a Free Consultation
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </div>
+        </section>
+
+    </div>
+
+
+    <!-- ============================================================
+         PAGE: ABOUT
+         ============================================================ -->
+    <div class="page" id="page-about">
+
+        <section class="page-hero">
+            <div class="page-hero-inner">
+                <div class="hero-label">About NIMO Global</div>
+                <h1>Our Story & Values</h1>
+                <p>A firm founded on the principles of accuracy, integrity, and unwavering commitment to our clients' financial success.</p>
+            </div>
+        </section>
+
+        <!-- Who We Are -->
+        <section class="section">
+            <div class="section-inner">
+                <div class="section-label">Who We Are</div>
+                <h2 class="section-title">Your Trusted Financial Partners</h2>
+                <div class="section-line"></div>
+                <div class="about-layout reveal">
+                    <div class="about-text">
+                        <p>NIMO Global Pvt Ltd is an Ahmedabad-based accounting and consultancy firm committed to providing businesses with clarity, compliance, and strategic financial guidance.</p>
+                        <p>Our approach combines deep technical expertise with a genuine understanding of each client's unique challenges. We don't believe in one-size-fits-all solutions — every engagement is crafted around your specific objectives.</p>
+                        <p>From startups navigating their first compliance requirements to established enterprises seeking advanced financial strategy, NIMO Global serves as the trusted partner businesses rely on.</p>
+                    </div>
+                    <div class="about-values">
+                        <div class="about-value">
+                            <h4>Integrity</h4>
+                            <p>Transparent practices and ethical standards at the foundation of every client relationship.</p>
+                        </div>
+                        <div class="about-value">
+                            <h4>Precision</h4>
+                            <p>Meticulous attention to detail in every transaction, report, and advisory deliverable.</p>
+                        </div>
+                        <div class="about-value">
+                            <h4>Commitment</h4>
+                            <p>Unwavering dedication to your success — measured by your growth and satisfaction.</p>
+                        </div>
+                        <div class="about-value">
+                            <h4>Innovation</h4>
+                            <p>Continuously evolving our methods for smarter, more efficient financial solutions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission & Vision -->
+        <section class="section" style="background: var(--off-white);">
+            <div class="section-inner">
+                <div class="section-label">Our Purpose</div>
+                <h2 class="section-title">Mission & Vision</h2>
+                <div class="section-line"></div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;" class="mv-layout reveal">
+                    <div style="padding: 2.25rem; background: var(--white); border: 1px solid var(--gray-200);">
+                        <div style="font-size: 0.68rem; letter-spacing: 3px; text-transform: uppercase; color: #000000; font-weight: 500; margin-bottom: 0.75rem;">Mission</div>
+                        <p style="font-family: var(--font-display); font-size: 1.15rem; color: #000000; line-height: 1.6; font-weight: 400;">To deliver reliable and value-driven financial and advisory services that support informed decision-making and sustainable growth.</p>
+                    </div>
+                    <div style="padding: 2.25rem; background: var(--white); border: 1px solid var(--gray-200);">
+                        <div style="font-size: 0.68rem; letter-spacing: 3px; text-transform: uppercase; color: #000000; font-weight: 500; margin-bottom: 0.75rem;">Vision</div>
+                        <p style="font-family: var(--font-display); font-size: 1.15rem; color: #000000; line-height: 1.6; font-weight: 400;">To be a trusted professional firm known for excellence, integrity, and client satisfaction.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team -->
+        <section class="section team-section">
+            <div class="section-inner">
+                <div class="section-label">Leadership</div>
+                <h2 class="section-title">Our Team</h2>
+                <p class="section-desc">Experienced professionals dedicated to your financial success.</p>
+                <div class="section-line"></div>
+                <div class="team-grid reveal">
+                    <div class="team-card">
+                        <div class="team-initials">MS</div>
+                        <h3>Monil Shah</h3>
+                        <div class="role">Co-Founder & Director</div>
+                        <div class="phone"><a href="tel:+917208758099">+91 7208758099</a></div>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-initials">NG</div>
+                        <h3>Nikunj Gosai</h3>
+                        <div class="role">Co-Founder & Director</div>
+                        <div class="phone"><a href="tel:+917203904849">+91 7203904849</a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section" id="contact-section">
+            <div class="section-inner">
+                <div class="section-label">Contact</div>
+                <h2 class="section-title">Get in Touch</h2>
+                <div class="section-line"></div>
+                <div class="contact-layout">
+                    <div class="reveal">
+                        <div class="contact-detail">
+                            <h4>Phone</h4>
+                            <p><a href="tel:+917208758099">+91 7208758099</a></p>
+                            <p><a href="tel:+917203904849">+91 7203904849</a></p>
+                        </div>
+                        <div class="contact-detail">
+                            <h4>Office</h4>
+                            <p>604, Kalash 6, Dhumketu Marg, Paladi,<br>Ahmedabad — 380007, Gujarat</p>
+                        </div>
+                        <div class="contact-detail">
+                            <h4>Hours</h4>
+                            <p>Monday – Saturday, 10:00 AM – 7:00 PM</p>
+                        </div>
+                    </div>
+                    <form class="contact-form reveal" onsubmit="event.preventDefault(); handleFormSubmit();">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="Your name" required>
+                        <label>Phone</label>
+                        <input type="tel" placeholder="Your phone number" required>
+                        <label>Service</label>
+                        <input type="text" placeholder="e.g. Tax Filing, Bookkeeping">
+                        <label>Message</label>
+                        <textarea placeholder="Tell us about your requirements..."></textarea>
+                        <button type="submit" class="form-submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+
+    <!-- ============================================================
+         FOOTER
+         ============================================================ -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-brand-name">NIMO Global</div>
+                    <p>Financial, tax, and advisory services with a client-first philosophy.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <a href="#" onclick="navigateTo('home'); return false;">Home</a>
+                    <a href="#" onclick="navigateTo('accounting'); return false;">Services</a>
+                    <a href="#" onclick="navigateTo('about'); return false;">About</a>
+                    <a href="#" onclick="navigateTo('about'); setTimeout(scrollToContact, 300); return false;">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <a href="#" onclick="navigateTo('accounting'); return false;">Bookkeeping</a>
+                    <a href="#" onclick="navigateTo('accounting'); return false;">Tax Planning</a>
+                    <a href="#" onclick="navigateTo('accounting'); return false;">Audit & Assurance</a>
+                    <a href="#" onclick="navigateTo('accounting'); return false;">GST Compliance</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <a href="tel:+917208758099">+91 7208758099</a>
+                    <a href="tel:+917203904849">+91 7203904849</a>
+                    <a href="#">604, Kalash 6, Dhumketu Marg, Paladi,<br>Ahmedabad – 380007</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 NIMO Global Pvt Ltd. All rights reserved.</span>
+                <span>Accounting &middot; Tax &middot; Advisory</span>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>
